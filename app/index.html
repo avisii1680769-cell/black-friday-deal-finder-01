@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17372d">
+  <title>Goodfind — a price field guide</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead">
+      <a class="wordmark" href="./" aria-label="Goodfind home"><span class="mark" aria-hidden="true">G</span><span>goodfind<span class="wordmark-dot">.</span></span></a>
+      <p class="masthead-note">A field guide to the prices worth a second look.</p>
+      <div class="edition"><span class="edition-dot"></span> BLACK FRIDAY <span class="edition-date">· 28 NOV 2026</span></div>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">THE WEEKEND PRICE NOTEBOOK <span>NO. 04</span></p>
+        <h1 id="hero-title">A good price<br><em>leaves a trail.</em></h1>
+        <p class="hero-deck">Offers with a source, a timestamp and the fine print in view. Start with the numbers; keep the context.</p>
+      </div>
+      <div class="hero-stamp" aria-label="Price checks made today">
+        <span class="stamp-orbit orbit-one"></span><span class="stamp-orbit orbit-two"></span>
+        <span class="stamp-label">FIELD CHECK</span><strong>08<span>:</span>55</strong><span class="stamp-zone">CST · TODAY</span>
+      </div>
+      <div class="hero-foot"><span>49 offers on the board</span><span class="hero-rule"></span><span>Price-history claims are kept separate from listed markdowns.</span></div>
+    </section>
+
+    <div class="desk">
+      <aside class="filter-rail" aria-label="Deal filters">
+        <div class="rail-heading"><span class="eyebrow">TUNE THE LIST</span><span class="rail-index">01 / 03</span></div>
+        <label class="field-label" for="search">Find a product</label>
+        <div class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.5 4.5"></path></svg><input id="search" type="search" placeholder="Try “headphones”" autocomplete="off"></div>
+        <label class="field-label" for="category">Category</label>
+        <select id="category"><option value="">All categories</option></select>
+        <label class="field-label" for="store">Store</label>
+        <select id="store"><option value="">All stores</option></select>
+        <label class="field-label" for="minimum">Minimum listed cut</label>
+        <select id="minimum">
+          <option value="0">Any markdown</option>
+          <option value="20">20% or more</option>
+          <option value="30">30% or more</option>
+          <option value="40">40% or more</option>
+          <option value="50">50% or more</option>
+        </select>
+        <div class="rail-note"><span class="note-star" aria-hidden="true">✳</span><p>A listed discount compares the store’s shown prices. It does not prove a historical low.</p></div>
+        <button id="reset" class="reset-button" type="button">Clear all filters <span aria-hidden="true">↗</span></button>
+      </aside>
+
+      <main class="results" id="results">
+        <div class="results-topline">
+          <div><p class="eyebrow">THE CURRENT READ</p><h2>Shop the signal<span class="title-period">.</span></h2></div>
+          <label class="sort-control"><span>Arrange by</span><select id="sort"><option value="signal">Strongest evidence</option><option value="discount">Largest listed cut</option><option value="saving">Most dollars saved</option></select></label>
+        </div>
+        <div class="result-meta"><p id="result-count" aria-live="polite">Loading checked prices…</p><div class="meta-legend"><span class="legend-dot legend-strong"></span> listed cut <span class="legend-divider">/</span><span class="legend-dot legend-caution"></span> reference caution</div></div>
+        <div class="deal-grid" id="deal-grid"></div>
+        <p id="empty-state" class="empty-state" hidden>No matches. Try clearing one filter.</p>
+        <footer class="page-footer"><span>GOODFIND · PRICE NOTES FOR PEOPLE, NOT HYPE</span><span id="footer-time">Checked 28 Nov 2026 · CST</span></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
